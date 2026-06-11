@@ -1,0 +1,21 @@
+터미널 입력
+
+/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
+
+echo 'eval "$(/opt/homebrew/bin/brew shellenv)"' >> ~/.zprofile
+eval "$(/opt/homebrew/bin/brew shellenv)"
+
+source ~/.zprofile
+
+brew --version
+
+brew install git
+
+git --version
+
+node 설치
+
+brew install node@24
+
+node -v
+버전확인
